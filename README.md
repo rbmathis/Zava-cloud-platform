@@ -1,2 +1,5 @@
 # Zava-cloud-platform
-[FlowLens Demo] Cloud infrastructure and IaC — Team: Cloud Platform, Group: Infrastructure
+
+Cloud infrastructure and IaC
+
+Update 1 by James Chen
