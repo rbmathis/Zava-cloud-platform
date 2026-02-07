@@ -2,4 +2,4 @@
 
 Cloud infrastructure and IaC
 
-Update 5 by Marcus Williams
+Update 6 by Yuki Tanaka
