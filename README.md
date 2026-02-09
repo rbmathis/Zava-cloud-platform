@@ -2,4 +2,4 @@
 
 Cloud infrastructure and IaC
 
-Update 7 by Priya Sharma
+Update 8 by David Kim
